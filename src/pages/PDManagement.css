@@ -1,0 +1,159 @@
+.pd-management {
+  width: 100%;
+  padding: 20px;
+}
+
+.pd-header {
+  margin-bottom: 30px;
+}
+
+.pd-header h1 {
+  color: #2c3e50;
+  font-size: 32px;
+  margin: 0 0 5px 0;
+}
+
+.pd-subtitle {
+  color: #7f8c8d;
+  font-size: 16px;
+  margin: 0;
+}
+
+.pd-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  flex-wrap: nowrap !important;
+  width: 100%;
+}
+
+.pd-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: #7f8c8d;
+  transition: all 0.3s;
+  position: relative;
+  bottom: -2px;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  min-width: fit-content;
+}
+
+.pd-tab:hover {
+  color: #3498db;
+  background: #f8f9fa;
+}
+
+.pd-tab.active {
+  color: #3498db;
+  border-bottom-color: #3498db;
+  background: #f8f9fa;
+}
+
+.tab-icon {
+  font-size: 20px;
+}
+
+.tab-label {
+  font-size: 16px;
+}
+
+.pd-content {
+  width: 100%;
+}
+
+/* Override page headers in nested components */
+.pd-content .page-header {
+  margin-bottom: 20px;
+}
+
+.pd-content .page-header h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.pd-content .patients-page,
+.pd-content .doctors-page {
+  max-width: 100%;
+  padding: 0;
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+  .pd-management {
+    padding: 15px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .pd-management {
+    padding: 0;
+  }
+
+  .pd-header h1 {
+    font-size: 24px;
+  }
+
+  .pd-subtitle {
+    font-size: 14px;
+  }
+
+  .pd-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+  }
+  
+  .pd-tab {
+    padding: 10px 16px;
+    font-size: 14px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  
+  .tab-icon {
+    font-size: 18px;
+  }
+
+  .tab-label {
+    font-size: 14px;
+  }
+
+  .pd-content {
+    padding: 0;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+  .pd-header h1 {
+    font-size: 20px;
+  }
+
+  .pd-tab {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .tab-icon {
+    font-size: 16px;
+  }
+}
+
